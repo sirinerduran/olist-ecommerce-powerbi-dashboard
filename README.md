@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing **96,000+ orders** and **14M in product revenue** across the Brazilian e-commerce marketplace Olist (2016–2018). This project visualizes core sales drivers, customer payment preferences, regional demand, and delivery performance.
 
-> 🔗 **Related SQL Project:** Looking for the exploratory data analysis and SQL queries behind this dataset? Check out my [Olist E-Commerce SQL Analysis Repository](https://github.com/sirinerduran/olist_sales_analysis).
+> 🔗 **Related SQL Project:** You can find the SQL queries and exploratory data analysis for this dataset in my [Olist E-Commerce SQL Analysis](https://github.com/sirinerduran/olist_sales_analysis) repository.
 
 ---
 
